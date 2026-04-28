@@ -1,2 +1,7 @@
-# demo-estudio-juridico-simonetti
-Demo web para Estudio Jurídico Simonetti — diseñada por eterlab.
+# Estudio Jurídico Simonetti
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
